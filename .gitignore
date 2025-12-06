@@ -1,0 +1,47 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.zip
+*.tar.gz
+*.mp4
+*.mp3
+*.wav
+*.npy
+*.pkl
+*.h5
+*.pt
+*.onnx
+*.log
+.DS_Store
+# Virtual env
+venv/
+
+# Cache
+__pycache__/
+*.pyc
+
+# Model files
+*.gguf
+*.pt
+*.bin
+*.h5
+*.onnx
+
+# spaCy large models
+en_core_web_lg/
+
+# Data / logs
+*.db
+*.sqlite
+*.log
+
+# CUDA / Torch libs
+*.so
+*.so.*
+
+# Other large files
+*.zip
+*.npy
+*.pkl
